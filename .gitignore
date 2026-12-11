@@ -1,0 +1,23 @@
+# Build output and dependencies
+node_modules/
+bin/
+obj/
+dist/
+.angular/
+.vs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+appsettings.Production.json
+*.user
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
